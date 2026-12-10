@@ -51,15 +51,15 @@
     "deploy": "cf deploy --prebuilt"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261124.1",
-    "@noble/hashes": "2.4.0",
-    "@types/node": "24.19.2",
+    "@cloudflare/workers-types": "5.20261203.1",
+    "@noble/hashes": "2.5.0",
+    "@types/node": "24.19.4",
     "acorn": "8.19.0",
     "cf": "1.0.0-rc.6",
     "esbuild": "0.28.2",
-    "playwright": "1.65.1",
-    "sharp": "0.35.5",
+    "playwright": "1.65.2",
+    "sharp": "0.35.6",
     "typescript": "7.0.2",
-    "wrangler": "4.167.0"
+    "wrangler": "4.171.0"
   }
 }
